@@ -47,10 +47,6 @@ A challenging tower defense game where players defend their village against wave
 
 ### Prerequisites
 - Unity 2022.3.62f1
-- Git
 
-### Installation
-```bash
-git clone https://github.com/YourUsername/Zombie-Defense-TD.git
-cd Zombie-Defense-TD
-# Open in Unity and build for your target platform
+
+
